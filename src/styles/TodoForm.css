@@ -1,0 +1,55 @@
+.todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--gray-medium);
+  font-size: 16px;
+}
+
+.todo-input:focus {
+  border-color: var(--primary-color);
+  outline: none;
+}
+
+.add-button {
+  padding: 12px 18px;
+  background: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity .2s;
+}
+
+.add-button:hover {
+  opacity: 0.9;
+}
+
+.error-message {
+  color: var(--danger-color);
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .todo-form {
+  flex-direction: column;
+  margin-bottom: 30px;
+}
+.todo-input {
+  padding: 10px;
+  font-size: 14px;
+}
+.add-button {
+  padding: 10px;
+  border: none;
+  font-size: 14px;
+}
+}

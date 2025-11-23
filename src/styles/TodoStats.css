@@ -1,0 +1,17 @@
+.active-todos-block {
+  background: var(--gray-light);
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid var(--gray-medium);
+  margin-bottom: 20px;
+  font-size: 15px;
+  color: var(--text-color);
+}
+
+.active-todos-block > div {
+  margin-bottom: 6px;
+}
+
+.active-todos-block > div:last-child {
+  margin-bottom: 0;
+}
